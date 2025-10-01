@@ -1,0 +1,39 @@
+body {
+  font-family: 'Tajawal', sans-serif;
+  background: linear-gradient(to bottom, #0d1117, #161b22);
+  color: white;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  background: #111;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+.logo, .logo-small { height: 50px; }
+#intro {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: url('assets/bg.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeOut 3s forwards;
+}
+.intro-content { background: rgba(0,0,0,0.6); padding: 20px; border-radius: 10px; }
+@keyframes fadeOut { 0% {opacity:1;} 90%{opacity:1;} 100%{opacity:0;visibility:hidden;} }
+.upload { margin: 20px; padding: 15px; border: 2px dashed #555; border-radius: 8px; }
+button { padding: 8px 12px; margin: 5px; border: none; border-radius: 6px; cursor: pointer; }
+#addRow { background: #7c3aed; color: white; }
+#copyResult { background: #22c55e; color: white; }
+.table-section { padding: 20px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; border-bottom: 1px solid #333; }
+td select, td input { width: 100%; padding: 5px; }
+.actions button { margin: 2px; }
